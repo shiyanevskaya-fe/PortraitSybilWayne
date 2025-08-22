@@ -59,9 +59,9 @@
    - Публичное отображение одобренных видео (шорткод [display_videomaterials]).
 
 - Custom Post Type "Персонажи":
-
-<img width="1000" height="900" alt="wp-example" src="https://github.com/user-attachments/assets/51d5d3ef-eea5-4ae7-8519-befcd52dab8d" />
-
   - Добавление, редактирование записей о персонажах в админ-панели.
   - Настраиваемые поля (имя, описание, изображение) через SCF.
   - Публичное отображение через шорткод [all_characters].
+ 
+
+<img width="1000" height="900" alt="wp-example" src="https://github.com/user-attachments/assets/51d5d3ef-eea5-4ae7-8519-befcd52dab8d" />
